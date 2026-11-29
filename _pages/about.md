@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello there! This is Wen Perng (彭琝(ㄨㄣˊ)), a Ph.D. student at the ECE department, University of Illinois, Urbana-Champaign. My interest is in the field of optimization and the related learning theory, information theory. Furthermore, I'm also mildly interested in (differential) geometry and its applications in information science.
+Hello there! This is Wen Perng (彭琝(ㄨㄣˊ)), a Ph.D. student at the ECE department, University of Illinois, Urbana-Champaign. My interest is in the field of optimization and the related intersection with learning theory and information theory. Furthermore, I'm also mildly interested in (differential) geometry and its applications in information science.
 
 My current research at UIUC is under the guidance of professor [Bruce Hajek](https://hajek.ece.illinois.edu/) at the Coordinated Science Laboratory. The research topic was on optimization algorithms and guarantees on the problem of graph matching / alignment.
 
