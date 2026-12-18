@@ -2,7 +2,7 @@
 layout: page
 title: "Topological Data Analysis (unfinished)"
 description: "Lecture notes for the course \"Introduction to Topological Data Analysis\" (ECE598) given in the fall of 2026 by Prof. Yuliy Baryshnikov."
-# img: /assets/img/projects/polar_code.png
+img: /assets/img/projects/TDA.png
 date: 2026-12-07
 category: Notes
 ---
